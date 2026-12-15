@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bohdan&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 2335, Total PRs: 343, Total Issues: 305, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 2335, Total PRs: 343, Total Issues: 309, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 121.62248473132122;
+        stroke-dashoffset: 121.6220174501773;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >305</text>
+      >309</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
