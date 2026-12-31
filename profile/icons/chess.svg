@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <title>chess_api</title>
+  <rect width="56" height="56" rx="12" fill="#b6a5f3"/>
+  <g transform="translate(3 3)"><path d="M9 45 Q8 37 22 28 L26 22 L12 30 L5 25 L16 9 L15 3 L23 7 L28 3 L29 9 Q45 12 42 45 Z" stroke="#202538" stroke-width="2.4" fill="#fffef3" stroke-linejoin="round"/><circle cx="17" cy="16" r="2.1" fill="#202538"/><path d="M16 41 H38 M30 14 Q39 21 37 33" fill="none" stroke="#202538" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
